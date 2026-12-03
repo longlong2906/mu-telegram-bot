@@ -753,7 +753,7 @@
         "status": "STATUS_FULL_TIME",
         "state": "post",
         "completed": true,
-        "venue": "St. James' Park",
+        "venue": null,
         "home_score": 2,
         "away_score": 1,
         "home_penalties": null,
@@ -763,7 +763,8 @@
         "url": "https://www.espn.com/soccer/match/_/gameId/401879217/manchester-united-newcastle-united"
       },
       "sent": [
-        "24h"
+        "24h",
+        "result"
       ],
       "announced_kickoff": "2026-12-02T20:15:00+00:00"
     },
