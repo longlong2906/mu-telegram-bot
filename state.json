@@ -736,8 +736,10 @@
         "away_winner": false,
         "url": "https://www.espn.com/soccer/match/_/gameId/401879210/coventry-city-manchester-united"
       },
-      "sent": [],
-      "announced_kickoff": null
+      "sent": [
+        "24h"
+      ],
+      "announced_kickoff": "2026-12-05T15:00:00+00:00"
     },
     "401879217": {
       "match": {
