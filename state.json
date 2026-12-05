@@ -718,27 +718,25 @@
         "id": "401879210",
         "league": "eng.1",
         "league_name": "English Premier League",
-        "kickoff": "2026-12-05T15:00:00+00:00",
+        "kickoff": "2026-12-05T16:35:00+00:00",
         "time_valid": true,
         "home": "Manchester United",
         "away": "Coventry City",
         "home_id": "360",
         "away_id": "388",
-        "status": "STATUS_SCHEDULED",
-        "state": "pre",
+        "status": "STATUS_SECOND_HALF",
+        "state": "in",
         "completed": false,
         "venue": "Old Trafford",
-        "home_score": null,
-        "away_score": null,
+        "home_score": 3,
+        "away_score": 1,
         "home_penalties": null,
         "away_penalties": null,
         "home_winner": false,
         "away_winner": false,
-        "url": "https://www.espn.com/soccer/match/_/gameId/401879210/coventry-city-manchester-united"
+        "url": null
       },
-      "sent": [
-        "24h"
-      ],
+      "sent": [],
       "announced_kickoff": "2026-12-05T15:00:00+00:00"
     },
     "401879217": {
