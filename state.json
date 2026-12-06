@@ -724,17 +724,17 @@
         "away": "Coventry City",
         "home_id": "360",
         "away_id": "388",
-        "status": "STATUS_SECOND_HALF",
-        "state": "in",
-        "completed": false,
+        "status": "STATUS_FULL_TIME",
+        "state": "post",
+        "completed": true,
         "venue": "Old Trafford",
         "home_score": 3,
         "away_score": 1,
         "home_penalties": null,
         "away_penalties": null,
-        "home_winner": false,
+        "home_winner": true,
         "away_winner": false,
-        "url": null
+        "url": "https://www.espn.com/soccer/match/_/gameId/401879210/coventry-city-manchester-united"
       },
       "sent": [],
       "announced_kickoff": "2026-12-05T15:00:00+00:00"
