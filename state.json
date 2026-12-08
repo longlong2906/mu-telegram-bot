@@ -1278,6 +1278,32 @@
         "result"
       ],
       "announced_kickoff": null
+    },
+    "401938986": {
+      "match": {
+        "id": "401938986",
+        "league": "eng.fa",
+        "league_name": "English FA Cup",
+        "kickoff": "2027-01-09T15:00:00+00:00",
+        "time_valid": true,
+        "home": "Chelsea",
+        "away": "Manchester United",
+        "home_id": "363",
+        "away_id": "360",
+        "status": "STATUS_SCHEDULED",
+        "state": "pre",
+        "completed": false,
+        "venue": "Stamford Bridge",
+        "home_score": null,
+        "away_score": null,
+        "home_penalties": null,
+        "away_penalties": null,
+        "home_winner": false,
+        "away_winner": false,
+        "url": "https://www.espn.com/soccer/match/_/gameId/401938986/manchester-united-chelsea"
+      },
+      "sent": [],
+      "announced_kickoff": null
     }
   }
 }
