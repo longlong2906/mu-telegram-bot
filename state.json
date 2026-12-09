@@ -1152,7 +1152,7 @@
         "status": "STATUS_FULL_TIME",
         "state": "post",
         "completed": true,
-        "venue": "Old Trafford",
+        "venue": null,
         "home_score": 1,
         "away_score": 1,
         "home_penalties": null,
@@ -1162,7 +1162,8 @@
         "url": "https://www.espn.com/soccer/match/_/gameId/401915371/rb-leipzig-manchester-united"
       },
       "sent": [
-        "24h"
+        "24h",
+        "result"
       ],
       "announced_kickoff": "2026-12-08T20:00:00+00:00"
     },
