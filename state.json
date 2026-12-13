@@ -701,7 +701,7 @@
         "status": "STATUS_FULL_TIME",
         "state": "post",
         "completed": true,
-        "venue": "Selhurst Park",
+        "venue": null,
         "home_score": 2,
         "away_score": 1,
         "home_penalties": null,
@@ -711,7 +711,8 @@
         "url": "https://www.espn.com/soccer/match/_/gameId/401879207/manchester-united-crystal-palace"
       },
       "sent": [
-        "24h"
+        "24h",
+        "result"
       ],
       "announced_kickoff": "2026-12-13T19:00:00+00:00"
     },
