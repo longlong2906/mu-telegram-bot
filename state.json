@@ -675,7 +675,7 @@
         "status": "STATUS_FULL_TIME",
         "state": "post",
         "completed": true,
-        "venue": "Emirates Stadium",
+        "venue": null,
         "home_score": 3,
         "away_score": 2,
         "home_penalties": null,
@@ -685,7 +685,8 @@
         "url": "https://www.espn.com/soccer/match/_/gameId/401879204/manchester-united-arsenal"
       },
       "sent": [
-        "24h"
+        "24h",
+        "result"
       ],
       "announced_kickoff": "2026-12-20T16:30:00+00:00"
     },
