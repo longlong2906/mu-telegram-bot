@@ -182,8 +182,10 @@
         "away_winner": false,
         "url": "https://www.espn.com/soccer/match/_/gameId/401878728/manchester-united-brighton-hove-albion"
       },
-      "sent": [],
-      "announced_kickoff": null
+      "sent": [
+        "24h"
+      ],
+      "announced_kickoff": "2027-01-02T12:30:00+00:00"
     },
     "401878755": {
       "match": {
