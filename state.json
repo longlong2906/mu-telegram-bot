@@ -173,7 +173,7 @@
         "status": "STATUS_FULL_TIME",
         "state": "post",
         "completed": true,
-        "venue": null,
+        "venue": "American Express Stadium",
         "home_score": 4,
         "away_score": 2,
         "home_penalties": null,
