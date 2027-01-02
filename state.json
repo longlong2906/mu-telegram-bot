@@ -173,7 +173,7 @@
         "status": "STATUS_FULL_TIME",
         "state": "post",
         "completed": true,
-        "venue": "American Express Stadium",
+        "venue": null,
         "home_score": 4,
         "away_score": 2,
         "home_penalties": null,
@@ -183,7 +183,8 @@
         "url": "https://www.espn.com/soccer/match/_/gameId/401878728/manchester-united-brighton-hove-albion"
       },
       "sent": [
-        "24h"
+        "24h",
+        "result"
       ],
       "announced_kickoff": "2027-01-02T12:30:00+00:00"
     },
